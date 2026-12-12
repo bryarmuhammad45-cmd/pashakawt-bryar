@@ -3,6 +3,7 @@
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:label="پاشەکەوتی بڕیار"
+        android:icon="@drawable/ic_launcher"
         android:allowBackup="true">
 
         <activity
