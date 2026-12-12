@@ -1,9 +1,8 @@
-
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:label="پاشەکەوتی بڕیار"
-        android:icon="@drawable/ic_launcher"
+        android:icon="@drawable/file_000000000b8081f48053f12a8e1e44c4"
         android:allowBackup="true">
 
         <activity
